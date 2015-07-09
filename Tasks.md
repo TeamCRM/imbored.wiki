@@ -14,7 +14,7 @@ No Shoes
 
 These are the intended filters;
 
-* *amusement-park
+* amusement-park
 * art-gallery
 * aquarium
 * bowling_alley
